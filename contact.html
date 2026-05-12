@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Lumière Studio</title>
+  <meta name="description" content="Begin a conversation with Lumière Studio. Available worldwide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="light">
+  <div class="loader"><div class="loader__mark"><em>Lumière</em></div><div class="loader__bar"></div></div>
+  <div class="scroll-progress"></div>
+  <div class="cursor-glow"></div>
+
+  <nav class="nav">
+    <a href="home.html" class="nav__brand">Lumi<span>è</span>re</a>
+    <div class="nav__links">
+      <a href="home.html">Studio</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="stories.html">Stories</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+    <button class="nav__theme" data-theme-toggle>Dark Mode</button>
+    <button class="nav__burger" aria-label="menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <section class="page-hero">
+    <span class="eyebrow">Contact</span>
+    <h1 class="h-display" data-split>Begin a <span class="italic">conversation.</span></h1>
+    <p>We respond personally within 48 hours. For weddings, please include the date and location of your day.</p>
+  </section>
+
+  <section class="section">
+    <div class="contact">
+      <form class="form reveal">
+        <div class="field"><label>Your Name</label><input type="text" required placeholder="Anna Whitfield" /></div>
+        <div class="field"><label>Email</label><input type="email" required placeholder="anna@example.com" /></div>
+        <div class="field"><label>Project Type</label>
+          <select><option>Wedding Film & Photography</option><option>Editorial / Fashion</option><option>Engagement & Couple</option><option>Event</option><option>Other</option></select>
+        </div>
+        <div class="field"><label>Date & Location</label><input type="text" placeholder="June 2026 · Lake Como, Italy" /></div>
+        <div class="field"><label>Tell us about your story</label><textarea placeholder="The day, the people, the music…"></textarea></div>
+        <button type="submit" class="btn btn--solid">Send Enquiry <span class="arrow">→</span></button>
+      </form>
+
+      <aside class="contact__info reveal reveal--delay-1">
+        <h3>Atelier</h3>
+        <p><strong>New York</strong><br/>24 Atelier Lane, Brooklyn NY 11211</p>
+        <p style="margin-top:1rem"><strong>Lisbon</strong><br/>Rua das Flores 18, 1200-194</p>
+        <p style="margin-top:1.5rem"><strong>Email</strong><br/>hello@lumiere.studio</p>
+        <p style="margin-top:1rem"><strong>Phone / WhatsApp</strong><br/>+1 555 010 2024</p>
+        <div class="contact__socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://wa.me/15550102024" target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://vimeo.com" target="_blank" rel="noopener">Vimeo</a>
+        </div>
+      </aside>
+    </div>
+
+    <iframe class="map" loading="lazy" allowfullscreen
+      src="https://www.google.com/maps?q=Brooklyn,+NY&output=embed"></iframe>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand"><a class="nav__brand" href="home.html">Lumi<span>è</span>re</a><p>Boutique cinematography & photography — NYC · Lisbon · Worldwide.</p></div>
+      <div><h4>Studio</h4><ul><li><a href="home.html">About</a></li><li><a href="/portfolio.html">Portfolio</a></li><li><a href="/stories.html">Stories</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="contact.html">Enquire</a></li><li><a href="mailto:hello@lumiere.studio">hello@lumiere.studio</a></li></ul></div>
+      <div><h4>Follow</h4><ul><li><a href="https://instagram.com">Instagram</a></li><li><a href="https://vimeo.com">Vimeo</a></li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Lumière Studio.</span><span>Made with quiet obsession.</span></div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/15550102024" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24z"/></svg>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>

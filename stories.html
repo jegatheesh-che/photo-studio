@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wedding Stories — Lumière Studio</title>
+  <meta name="description" content="Long-form wedding stories and films from the Lumière archive." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="light">
+  <div class="loader"><div class="loader__mark"><em>Lumière</em></div><div class="loader__bar"></div></div>
+  <div class="scroll-progress"></div>
+  <div class="cursor-glow"></div>
+
+  <nav class="nav">
+    <a href="home.html" class="nav__brand">Lumi<span>è</span>re</a>
+    <div class="nav__links">
+      <a href="home.html">Studio</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="stories.html" class="active">Stories</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <button class="nav__theme" data-theme-toggle>Dark Mode</button>
+    <button class="nav__burger" aria-label="menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <section class="page-hero">
+    <span class="eyebrow">Wedding Stories</span>
+    <h1 class="h-display" data-split>Films that <span class="italic">remember.</span></h1>
+    <p>Long-form chapters from the Lumière archive — three days in Tuscany, a sunrise in Marrakech, a riad lit only by candle.</p>
+  </section>
+
+  <section class="section">
+    <div class="stories">
+      <a class="story reveal" href="#"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=80" alt=""/><div class="story__overlay"><small>Chapter 01 — Tuscany</small><h3>Anna & Theo, A Tuscan Vow</h3><p>Three days of olive groves, candlelight, and a string quartet at midnight.</p></div></a>
+      <a class="story reveal reveal--delay-1" href="#"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=1200&q=80" alt=""/><div class="story__overlay"><small>Chapter 02 — Marrakech</small><h3>Layla & Idris, A Riad Wedding</h3><p>Sunset on the rooftops, henna by lantern, and a private courtyard ceremony.</p></div></a>
+      <a class="story reveal" href="#"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=1200&q=80" alt=""/><div class="story__overlay"><small>Chapter 03 — Lake Como</small><h3>Beatrice & Marco, The Vineyard</h3><p>An autumn ceremony on the water, scored to a single cello.</p></div></a>
+      <a class="story reveal reveal--delay-1" href="#"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=1200&q=80" alt=""/><div class="story__overlay"><small>Chapter 04 — Provence</small><h3>Camille & Henri, Lavender Vows</h3><p>Dusk in the fields, a dinner under bare bulbs, fireworks for two.</p></div></a>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <div class="testimonial-track">
+      <div class="testimonial active"><blockquote>"Watching the film feels like stepping back inside the day."</blockquote><cite>— Anna & Theo</cite></div>
+      <div class="testimonial"><blockquote>"They moved like ghosts. We didn't notice them, and yet — every frame."</blockquote><cite>— Camille & Henri</cite></div>
+      <div class="testimonial-dots"><span class="dot active"></span><span class="dot"></span></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Your chapter, <span class="italic">in cinema.</span></h2>
+    <a href="contact.html" class="btn btn--light">Begin Enquiry <span class="arrow">→</span></a>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand"><a class="nav__brand" href="/home.html">Lumi<span>è</span>re</a><p>Boutique cinematography & photography — NYC · Lisbon · Worldwide.</p></div>
+      <div><h4>Studio</h4><ul><li><a href="home.html">About</a></li><li><a href="/portfolio.html">Portfolio</a></li><li><a href="/stories.html">Stories</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="contact.html">Enquire</a></li><li><a href="mailto:hello@lumiere.studio">hello@lumiere.studio</a></li></ul></div>
+      <div><h4>Follow</h4><ul><li><a href="https://instagram.com">Instagram</a></li><li><a href="https://vimeo.com">Vimeo</a></li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Lumière Studio.</span><span>Made with quiet obsession.</span></div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/15550102024" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24z"/></svg>
+  </a>
+
+  <div class="modal"><button class="modal__close">×</button><img alt="" /></div>
+  <script src="main.js"></script>
+</body>
+</html>

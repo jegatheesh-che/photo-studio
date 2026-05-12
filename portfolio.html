@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Lumière Studio</title>
+  <meta name="description" content="Selected wedding, couple, fashion and event photography from Lumière Studio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="light">
+  <div class="loader"><div class="loader__mark"><em>Lumière</em></div><div class="loader__bar"></div></div>
+  <div class="scroll-progress"></div>
+  <div class="cursor-glow"></div>
+
+  <nav class="nav">
+    <a href="home.html" class="nav__brand">Lumi<span>è</span>re</a>
+    <div class="nav__links">
+      <a href="home.html">Studio</a>
+      <a href="portfolio.html" class="active">Portfolio</a>
+      <a href="stories.html">Stories</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <button class="nav__theme" data-theme-toggle>Dark Mode</button>
+    <button class="nav__burger" aria-label="menu"><span></span><span></span><span></span></button>
+  </nav>
+
+  <section class="page-hero">
+    <span class="eyebrow">Portfolio</span>
+    <h1 class="h-display" data-split>A decade of <span class="italic">unrepeatable frames.</span></h1>
+    <p>From cliffside vows to runway editorials — a curated archive of moments we were trusted to keep.</p>
+  </section>
+
+  <section class="section">
+    <div class="filters">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="wedding">Wedding</button>
+      <button class="filter" data-filter="couple">Couple</button>
+      <button class="filter" data-filter="fashion">Fashion</button>
+      <button class="filter" data-filter="events">Events</button>
+    </div>
+
+    <div class="masonry">
+      <div class="tile reveal" data-cat="wedding"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=900&q=80" alt="" loading="lazy"/><div class="tile__cap"><small>Wedding • Tuscany</small><h4>Anna & Theo</h4></div></div>
+      <div class="tile reveal" data-cat="couple"><img src="https://images.unsplash.com/photo-1529636798458-92182e662485?w=900&q=80" alt="" loading="lazy"/><div class="tile__cap"><small>Couple • Big Sur</small><h4>Golden Hour</h4></div></div>
+      <div class="tile reveal" data-cat="fashion"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=900&q=80" alt="" loading="lazy"/><div class="tile__cap"><small>Editorial • Vogue IT</small><h4>Maison Noir</h4></div></div>
+      <div class="tile reveal" data-cat="wedding"><img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=900&q=80" alt="" loading="lazy"/><div class="tile__cap"><small>Wedding • Lake Como</small><h4>The Vineyard</h4></div></div>
+      <div class="tile reveal" data-cat="events"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=900&q=80" alt="" loading="lazy"/><div class="tile__cap"><small>Event • Paris</small><h4>Atelier Soirée</h4></div></div>
+      <div class="tile reveal" data-cat="couple"><img src="https://images.unsplash.com/photo-1503516459261-40c66117780a?w=900&q=80" alt="" loading="lazy"/><div class="tile__cap"><small>Engagement • NYC</small><h4>City Lights</h4></div></div>
+      <div class="tile reveal" data-cat="wedding"><img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=900&q=80" alt="" loading="lazy"/><div class="tile__cap"><small>Wedding • Marrakech</small><h4>Layla & Idris</h4></div></div>
+      <div class="tile reveal" data-cat="fashion"><img src="https://images.unsplash.com/photo-1485231183945-fffde7cc051e?w=900&q=80" alt="" loading="lazy"/><div class="tile__cap"><small>Editorial • Lisbon</small><h4>Slow Linen</h4></div></div>
+      <div class="tile reveal" data-cat="events"><img src="https://images.unsplash.com/photo-1525258946800-98cfd641d0de?w=900&q=80" alt="" loading="lazy"/><div class="tile__cap"><small>Gala • Milan</small><h4>House of Velvet</h4></div></div>
+      <div class="tile reveal" data-cat="couple"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=900&q=80" alt="" loading="lazy"/><div class="tile__cap"><small>Couple • Marrakech</small><h4>Riad Mornings</h4></div></div>
+      <div class="tile reveal" data-cat="wedding"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=900&q=80" alt="" loading="lazy"/><div class="tile__cap"><small>Wedding • Provence</small><h4>Lavender Vows</h4></div></div>
+      <div class="tile reveal" data-cat="fashion"><img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=900&q=80" alt="" loading="lazy"/><div class="tile__cap"><small>Editorial • Berlin</small><h4>After Hours</h4></div></div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Have a story <span class="italic">in mind?</span></h2>
+    <p>Limited dates each season. We respond personally within 48 hours.</p>
+    <a href="contact.html" class="btn btn--light">Begin Enquiry <span class="arrow">→</span></a>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__grid">
+      <div class="footer__brand"><a class="nav__brand" href="/home.html">Lumi<span>è</span>re</a><p>Boutique cinematography & photography — NYC · Lisbon · Worldwide.</p></div>
+      <div><h4>Studio</h4><ul><li><a href="home.html">About</a></li><li><a href="/portfolio.html">Portfolio</a></li><li><a href="/stories.html">Stories</a></li></ul></div>
+      <div><h4>Contact</h4><ul><li><a href="contact.html">Enquire</a></li><li><a href="mailto:hello@lumiere.studio">hello@lumiere.studio</a></li></ul></div>
+      <div><h4>Follow</h4><ul><li><a href="https://instagram.com">Instagram</a></li><li><a href="https://vimeo.com">Vimeo</a></li></ul></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Lumière Studio.</span><span>Made with quiet obsession.</span></div>
+  </footer>
+
+  <a class="whatsapp" href="https://wa.me/15550102024" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24z"/></svg>
+  </a>
+
+  <div class="modal"><button class="modal__close">×</button><img alt="" /></div>
+  <script src="main.js"></script>
+</body>
+</html>
